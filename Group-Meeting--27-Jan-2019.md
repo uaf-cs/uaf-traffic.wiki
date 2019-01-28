@@ -4,6 +4,7 @@
 
 ### Create backlog
 chris, brandon: start frontend
+
 aj, cam: start backend
 
 ### Make architectual diagram
